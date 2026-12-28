@@ -1,0 +1,23 @@
+If_Customer_Buys,Then_Also_Buys,Support,Confidence,Lift
+pasta,escalope,0.006,0.373,4.7
+pasta,shrimp,0.005,0.322,4.51
+whole wheat pasta,olive oil,0.008,0.271,4.12
+"spaghetti, herb & pepper",ground beef,0.006,0.393,4.0
+"mineral water, herb & pepper",ground beef,0.007,0.391,3.98
+tomato sauce,ground beef,0.005,0.377,3.84
+mushroom cream sauce,escalope,0.006,0.301,3.79
+"spaghetti, frozen vegetables",tomatoes,0.007,0.239,3.5
+"mineral water, soup",olive oil,0.005,0.225,3.42
+"ground beef, milk",olive oil,0.005,0.224,3.4
+herb & pepper,ground beef,0.016,0.323,3.29
+"cooking oil, ground beef",spaghetti,0.005,0.571,3.28
+"spaghetti, grated cheese",ground beef,0.005,0.323,3.28
+"chocolate, frozen vegetables",shrimp,0.005,0.233,3.25
+"mineral water, shrimp",frozen vegetables,0.007,0.305,3.2
+"spaghetti, frozen vegetables",ground beef,0.009,0.311,3.17
+"spaghetti, frozen vegetables",olive oil,0.006,0.206,3.12
+"milk, frozen vegetables",olive oil,0.005,0.203,3.09
+"milk, spaghetti",olive oil,0.007,0.203,3.08
+"spaghetti, pancakes",olive oil,0.005,0.201,3.05
+"spaghetti, frozen vegetables",shrimp,0.006,0.215,3.01
+"ground beef, shrimp",spaghetti,0.006,0.523,3.01
